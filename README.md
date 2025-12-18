@@ -123,7 +123,16 @@ npm run typecheck # tsc --noEmit
 
 ## Mock API Details (MSW)
 
-MSW intercepts requests only in **development mode**.
+This project has **no real backend**. To keep the deployed app working, MSW is enabled by default in both dev and production builds.
+
+Disable MSW (only if you replace `/api/*` with a real backend):
+
+```bash
+# Windows PowerShell
+$env:VITE_ENABLE_MSW="false"; npm run dev
+
+# Or set it in your hosting provider's env vars
+```
 
 Endpoints:
 - `GET /api/apps` → list of apps

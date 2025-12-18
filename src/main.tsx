@@ -6,9 +6,11 @@ import './index.css';
 
 // Start MSW
 async function enableMocking() {
-  if (process.env.NODE_ENV !== 'development') {
-    return;
-  }
+  // This app is intentionally "backend-less" (mock APIs only).
+  // In production deployments, `/api/*` would 404 unless MSW is enabled.
+  // You can disable MSW by setting `VITE_ENABLE_MSW=false`.
+  const shouldEnableMsw = import.meta.env.VITE_ENABLE_MSW !== 'false';
+  if (!shouldEnableMsw) return;
 
   const { worker } = await import('./mocks/browser');
 
