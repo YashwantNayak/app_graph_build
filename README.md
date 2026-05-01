@@ -230,4 +230,3 @@ These are beyond the strict minimum SRS, but kept lightweight:
 - Add a proper “simulate error” toggle UI for MSW
 - Make top bar title reflect selected app
 - Add node type variants (Service vs DB)
-
