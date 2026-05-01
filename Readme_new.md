@@ -1,0 +1,1 @@
+This project was completed as part of an assessment. The primary focus was on fixing minor bugs and improving the user interface for better usability and visual consistency.
